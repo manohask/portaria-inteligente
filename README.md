@@ -17,7 +17,7 @@ Tratamento de situações especiais: leitura de placa inválida, placa já regis
 
 ## Como testar
 
-- **Online:** acesse o link do GitHub Pages: `[COLE AQUI O LINK DO GITHUB PAGES]`
+- **Online:** acesse o link do GitHub Pages: `(https://manohask.github.io/portaria-inteligente/)`
 - **Localmente:** baixe este repositório e abra o arquivo `index.html` no navegador. Não precisa instalar nada.
 
 No painel, clique em **Simular chegada** (deixe a placa em branco para gerar uma aleatória ou digite uma no padrão `ABC1D23`). Use **Simular leitura com falha** para testar o erro de leitura e **Finalizar descarga** para liberar as docas.
